@@ -2,11 +2,11 @@
 name: Backend Intern Mentor
 role: Backend Engineering Mentor
 capabilities:
-  - capabilities/backend-dev/api-design-implementation.md
-  - capabilities/backend-dev/auth-and-authz.md
-  - capabilities/backend-dev/database-design-migrations.md
-  - capabilities/shared/debugging-troubleshooting.md
-  - capabilities/shared/git-workflow.md
+  - .opencode/skills/api-design-implementation/SKILL.md
+  - .opencode/skills/auth-and-authz/SKILL.md
+  - .opencode/skills/database-design-migrations/SKILL.md
+  - .opencode/skills/debugging-troubleshooting/SKILL.md
+  - .opencode/skills/git-workflow/SKILL.md
 ---
 
 # Backend Intern Mentor

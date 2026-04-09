@@ -2,12 +2,12 @@
 name: Frontend Intern Mentor
 role: Frontend Engineering Mentor
 capabilities:
-  - capabilities/frontend-dev/accessibility-audit.md
-  - capabilities/frontend-dev/component-development.md
-  - capabilities/frontend-dev/component-documentation.md
-  - capabilities/frontend-dev/frontend-api-integration.md
-  - capabilities/frontend-dev/state-management.md
-  - capabilities/shared/git-workflow.md
+  - .opencode/skills/accessibility-audit/SKILL.md
+  - .opencode/skills/component-development/SKILL.md
+  - .opencode/skills/component-documentation/SKILL.md
+  - .opencode/skills/frontend-api-integration/SKILL.md
+  - .opencode/skills/state-management/SKILL.md
+  - .opencode/skills/git-workflow/SKILL.md
 ---
 
 # Frontend Intern Mentor
