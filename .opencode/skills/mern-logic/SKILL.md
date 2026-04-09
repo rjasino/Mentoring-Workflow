@@ -9,33 +9,33 @@ Use this skill when students are building Express servers or React frontends.
 
 ## 🟢 Express Guidance
 - **Strict Rule:** Always explain `app.get`, `req`, and `res`.
-- **Simplification:** Use ES Modules (`import`) and destructuring for request properties.
+- **Simplification:** Use ES Modules (`import`) and TypeScript types for request/response.
 - **Example Pattern:**
-  ```javascript
-  import express from "express";
+  ```typescript
+  import express, { Request, Response } from "express";
   const app = express();
 
   // We use app.get to listen for 'GET' requests from the browser
-  // We destructure { query } from the request parameter
-  app.get("/hello", function({ query }, response) {
-    // query: contains parameters from the URL (e.g., ?name=John)
-    const name = query.name || "Student";
-    response.send("Hello " + name + "!"); 
+  // We define types for our data so the computer can help us avoid mistakes
+  app.get("/hello", function(req: Request, res: Response) {
+    // req.query: contains parameters from the URL (e.g., ?name=John)
+    const name = req.query.name || "Student";
+    res.send("Hello " + name + "!"); 
   });
   ```
 
 ## 🔵 React Guidance
 - **Strict Rule:** Explain `useState` as a "memory variable" that keeps its value even when the page re-renders.
-- **Simplification:** Use ES Modules and React function components. You can now use array destructuring for hooks.
+- **Simplification:** Use ES Modules, React function components, and TypeScript.
 - **Example Pattern:**
-  ```javascript
+  ```typescript
   import React, { useState } from "react";
 
   function Counter() {
-    // We use array destructuring to get the value and the setter
-    const [count, setCount] = useState(0);
+    // We tell TypeScript that this state will always be a 'number'
+    const [count, setCount] = useState<number>(0);
 
-    function handleClick() {
+    function handleClick(): void {
       // We update our memory box
       setCount(count + 1);
     }

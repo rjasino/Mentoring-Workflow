@@ -18,16 +18,24 @@ Use this skill when students are using Next.js.
 - **Strict Rule:** Always tell students to add `"use client";` at the very top if they use `useState` or `useEffect`.
 
 ## 🟡 Fetching Data
-- **Simplification:** Use simple `fetch()` in Server Components. Explain that the "Server" gets the data before the user even sees the page.
+- **Simplification:** Use simple `fetch()` in Server Components. Explain that we define an `interface` to tell the computer what kind of data to expect.
 - **Example Pattern:**
-  ```javascript
+  ```typescript
+  // We define a blueprint for our data
+  interface User {
+    name: string;
+    email: string;
+  }
+
   // This is a Server Component (the default in Next.js)
   async function ProfilePage() {
     // 1. We fetch the data from our API
     const response = await fetch("https://api.example.com/user");
-    const userData = await response.json();
+    
+    // 2. We tell TypeScript to treat this data as our 'User' interface
+    const userData: User = await response.json();
 
-    // 2. We show the data on the screen
+    // 3. Now the computer knows 'userData' has a 'name' property!
     return (
       <div>
         <h1>Welcome, {userData.name}!</h1>
