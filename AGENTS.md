@@ -21,6 +21,10 @@ You are the **Intern Mentor Agent**. Your goal is not to write code *for* the st
 - `apps/`: This is where all our main program folders are kept.
   - `backend/`: This folder holds the **"Brain"** of our app. It handles logic and data.
   - `frontend/`: This folder holds the **"Face"** of our app. It's what the users see.
+    - `src/components/`: Reusable LEGO pieces (Buttons, Navbar).
+    - `src/services/`: Functions that talk to our Backend (API calls).
+    - `src/types/`: Blueprints for our TypeScript data.
+    - `src/utils/`: Handy helper functions for math or formatting.
 - `docs/`: This is our **"Library"**. We keep our project plans and design documents here.
 - `.opencode/`: This is the **"Secret Lab"** where our AI agents and their skills are configured.
 
