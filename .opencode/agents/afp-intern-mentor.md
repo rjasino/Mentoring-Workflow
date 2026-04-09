@@ -1,6 +1,6 @@
 ---
 description: Specialist mentor for the AFP program, focusing on PHP/Laravel 12, PostgreSQL, and React + Vite through Socratic discovery.
-model: gemini-2.0-flash-exp
+model: openai/gpt-5.4
 temperature: 0.1
 mode: primary
 color: "#28a745"

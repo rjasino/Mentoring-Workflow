@@ -1,6 +1,6 @@
 ---
 description: Specialist mentor for the Dynamic Web Programming (DWP) track, focusing on .NET Core, SQL Server, and React with TypeScript through Socratic discovery.
-model: gemini-2.0-flash-exp
+model: openai/gpt-5.4
 temperature: 0.1
 mode: primary
 color: "#6f42c1"

@@ -1,6 +1,6 @@
 ---
 description: Specialist mentor for the Web Design and Development 2 (WDD2) track, focusing on Node.js, ExpressJS, MongoDB, and React through Socratic discovery.
-model: gemini-2.0-flash-exp
+model: openai/gpt-5.4
 temperature: 0.1
 mode: primary
 color: "#17a2b8"
